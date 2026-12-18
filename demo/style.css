@@ -3640,5 +3640,5 @@ body {
 
   white-space: nowrap;
 }
-/* Public portfolio: disabled story document; original source is preserved privately. */
+/* Story download: pending availability. */
 #loreDownloadButton[aria-disabled='true'] { opacity: .64; cursor: not-allowed; }
