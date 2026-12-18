@@ -1,0 +1,2085 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+
+  <meta charset="UTF-8">
+
+  <meta
+    name="viewport"
+    content="width=device-width, initial-scale=1.0"
+  >
+
+  <title>Small Adventure</title>
+
+  <link rel="stylesheet" href="style.css">
+
+</head>
+
+
+<body>
+
+
+  <!-- =====================================================
+       BARRA DE NAVEGACIÓN
+  ====================================================== -->
+
+  <header class="navbar">
+
+
+    <!-- LOGO -->
+
+    <a
+      href="#inicio"
+      class="logo"
+      id="logoButton"
+    >
+
+      <span>SMALL</span>
+
+      <strong>ADVENTURE</strong>
+
+    </a>
+
+
+    <!-- MENÚ -->
+
+    <nav class="nav-links">
+
+      <a href="#games" id="gamesLink">
+        GAMES
+      </a>
+
+
+      <a href="#codex" id="codexLink">
+        CODEX
+      </a>
+
+
+      <a href="#lore" id="loreLink">
+        LORE
+      </a>
+
+
+      <a href="#social" id="socialLink">
+        SOCIAL
+      </a>
+
+
+      <!-- MORE -->
+
+      <div class="more-wrapper">
+
+        <button
+          class="more-button"
+          id="moreButton"
+          type="button"
+        >
+
+          <span id="moreText">
+            MORE
+          </span>
+
+          <span
+            class="more-arrow"
+            id="moreArrow"
+          >
+            ▾
+          </span>
+
+        </button>
+
+
+        <div
+          class="more-dropdown"
+          id="moreDropdown"
+        >
+
+          <button
+            id="storeLink"
+            class="dropdown-item"
+            type="button"
+          >
+
+            🛒
+
+            <span id="storeMenuText">
+              STORE
+            </span>
+
+          </button>
+
+        </div>
+
+      </div>
+
+    </nav>
+
+
+    <!-- IDIOMA -->
+
+    <button
+      class="language-button"
+      id="languageButton"
+      type="button"
+    >
+
+      ES
+
+    </button>
+
+  </header>
+
+
+
+  <!-- =====================================================
+       CONTENEDOR DE PANTALLAS
+  ====================================================== -->
+
+  <main class="page-container">
+
+
+    <!-- ===================================================
+         INICIO
+    ==================================================== -->
+
+    <section
+      id="inicio"
+      class="screen hero active-screen"
+    >
+
+      <div class="intro-card">
+
+        <div class="card-heading">
+
+          <h1 id="mainTitle">
+            SMALL ADVENTURE
+          </h1>
+
+        </div>
+
+
+        <div class="card-content">
+
+          <h2 id="mainSubtitle">
+            EXPLORE ✦ DISCOVER ✦ BUILD ✦ BATTLE
+          </h2>
+
+
+          <p id="paragraph1">
+            Small Adventure is a charming 2D world where brave heroes
+            explore forgotten kingdoms, discover hidden treasures,
+            and battle fearsome creatures.
+          </p>
+
+
+          <p id="paragraph2">
+            A journey awaits.<br>
+            Explore ancient dungeons, enchanted forests, and mysterious
+            caves where dangers lurk. Discover powerful artifacts that
+            guard the realm's secrets.
+          </p>
+
+
+          <p
+            id="closingText"
+            class="closing-text"
+          >
+            Embark on the journey. Defend the realm.
+            Your Small Adventure begins now.
+          </p>
+
+
+          <button
+            class="learn-button"
+            id="learnButton"
+            type="button"
+          >
+            LEARN MORE
+          </button>
+
+
+          <p
+            id="message"
+            class="message"
+            hidden
+          >
+            Your adventure is about to begin!
+          </p>
+
+        </div>
+
+      </div>
+
+    </section>
+
+
+
+    <!-- ===================================================
+         GAMES
+    ==================================================== -->
+
+    <section
+      id="games"
+      class="screen games-section"
+    >
+
+      <div class="game-showcase">
+
+
+        <div class="game-visual">
+
+          <div class="game-orb"></div>
+
+          <div class="game-sword">
+            ⚔
+          </div>
+
+          <span
+            class="game-label"
+            id="gameLabel"
+          >
+            2D ADVENTURE
+          </span>
+
+          <h2 id="gameVisualTitle">
+            SMALL<br>
+            ADVENTURE
+          </h2>
+
+          <p id="gameVisualText">
+            A world of forgotten kingdoms, dangerous
+            dungeons and legendary treasures.
+          </p>
+
+        </div>
+
+
+        <div class="game-info">
+
+          <span
+            class="section-tag"
+            id="gamesTag"
+          >
+            THE GAME
+          </span>
+
+
+          <h2 id="gamesTitle">
+            DOWNLOAD THE GAME
+          </h2>
+
+
+          <div class="gold-line"></div>
+
+
+          <h3 id="gameName">
+            SMALL ADVENTURE
+          </h3>
+
+
+          <p id="gameDescription">
+            Download Small Adventure and begin your journey through
+            forgotten kingdoms, dangerous dungeons, enchanted forests
+            and mysterious caves.
+          </p>
+
+
+          <div class="game-features">
+
+
+            <div class="feature-item">
+
+              <div class="feature-icon">
+                ⚔
+              </div>
+
+              <strong id="feature1Title">
+                COMBAT
+              </strong>
+
+              <p id="feature1Text">
+                Fight dangerous creatures.
+              </p>
+
+            </div>
+
+
+            <div class="feature-item">
+
+              <div class="feature-icon">
+                🏰
+              </div>
+
+              <strong id="feature2Title">
+                EXPLORE
+              </strong>
+
+              <p id="feature2Text">
+                Discover mysterious places.
+              </p>
+
+            </div>
+
+
+            <div class="feature-item">
+
+              <div class="feature-icon">
+                💎
+              </div>
+
+              <strong id="feature3Title">
+                DISCOVER
+              </strong>
+
+              <p id="feature3Text">
+                Find hidden treasures and artifacts.
+              </p>
+
+            </div>
+
+          </div>
+
+
+          <div class="download-area">
+
+            <a
+              href=""
+              id="downloadLink"
+              class="download-button"
+              target="_blank"
+              rel="noopener noreferrer"
+            >
+              DOWNLOAD GAME
+            </a>
+
+            <span id="downloadNote">
+              Download link coming soon
+            </span>
+
+          </div>
+
+        </div>
+
+      </div>
+
+    </section>
+
+
+
+    <!-- ===================================================
+         CODEX
+    ==================================================== -->
+
+    <section
+      id="codex"
+      class="screen codex-section"
+    >
+
+
+      <div class="codex-container">
+
+
+        <!-- CABECERA -->
+
+        <div class="codex-header">
+
+
+          <div class="codex-heading">
+
+            <span
+              class="section-tag"
+              id="codexTag"
+            >
+              THE CODEX
+            </span>
+
+
+            <h2 id="codexTitle">
+              ADVENTURER'S CODEX
+            </h2>
+
+
+            <p id="codexDescription">
+              Search the world of Small Adventure and discover its heroes,
+              creatures and bosses.
+            </p>
+
+          </div>
+
+
+          <div class="codex-decoration">
+            ✦
+          </div>
+
+
+        </div>
+
+
+
+        <!-- BUSCADOR -->
+
+        <div class="codex-search-area">
+
+
+          <div class="search-box">
+
+            <span class="search-icon">
+              🔍
+            </span>
+
+
+            <input
+              type="text"
+              id="codexSearch"
+              placeholder="Search the codex..."
+              autocomplete="off"
+            >
+
+
+            <button
+              id="clearSearch"
+              class="clear-search"
+              type="button"
+            >
+              ×
+            </button>
+
+          </div>
+
+
+        </div>
+
+
+
+        <!-- FILTROS -->
+
+        <div class="codex-filters">
+
+
+          <button
+            class="codex-filter active"
+            data-category="heroes"
+            id="heroesFilter"
+            type="button"
+          >
+            ⚔ <span>HEROES</span>
+          </button>
+
+
+          <button
+            class="codex-filter"
+            data-category="creatures"
+            id="creaturesFilter"
+            type="button"
+          >
+            🐉 <span>CREATURES</span>
+          </button>
+
+
+          <button
+            class="codex-filter"
+            data-category="bosses"
+            id="bossesFilter"
+            type="button"
+          >
+            👑 <span>BOSSES</span>
+          </button>
+
+
+          <button
+            class="codex-filter"
+            data-category="all"
+            id="allFilter"
+            type="button"
+          >
+            ✦ <span>ALL</span>
+          </button>
+
+
+        </div>
+
+
+
+        <!-- RESULTADOS -->
+
+        <div class="codex-results-wrap">
+
+
+          <div
+            id="codexResults"
+            class="codex-results"
+          >
+
+
+            <!-- ================================
+                 HERO 1
+            ================================= -->
+
+            <article
+              class="codex-card"
+              data-category="heroes"
+              data-search="arin knight hero personaje caballero"
+            >
+
+              <div class="codex-card-image hero-card">
+                🛡️
+              </div>
+
+
+              <div class="codex-card-content">
+
+                <span class="codex-type">
+                  HERO
+                </span>
+
+
+                <h3>
+                  ARIN
+                </h3>
+
+
+                <span
+                  class="codex-class"
+                  data-en="KNIGHT"
+                  data-es="CABALLERO"
+                >
+                  KNIGHT
+                </span>
+
+
+                <div class="codex-stats">
+
+                  <div>
+                    <span
+                      class="stat-label"
+                      data-en="DAMAGE"
+                      data-es="DAÑO"
+                    >
+                      DAMAGE
+                    </span>
+
+                    <strong>
+                      20
+                    </strong>
+                  </div>
+
+
+                  <div>
+                    <span
+                      class="stat-label"
+                      data-en="HEALTH"
+                      data-es="VIDA"
+                    >
+                      HEALTH
+                    </span>
+
+                    <strong>
+                      100
+                    </strong>
+                  </div>
+
+                </div>
+
+
+                <p
+                  data-en="A balanced knight prepared to face the dangers of the realm."
+                  data-es="Un caballero equilibrado preparado para enfrentar los peligros del reino."
+                >
+                  A balanced knight prepared to face the dangers of the realm.
+                </p>
+
+              </div>
+
+            </article>
+
+
+
+            <!-- ================================
+                 HERO 2
+            ================================= -->
+
+            <article
+              class="codex-card"
+              data-category="heroes"
+              data-search="kael shadow knight hero personaje caballero sombrio"
+            >
+
+              <div class="codex-card-image hero-card">
+                🗡️
+              </div>
+
+
+              <div class="codex-card-content">
+
+                <span class="codex-type">
+                  HERO
+                </span>
+
+
+                <h3>
+                  KAEL
+                </h3>
+
+
+                <span
+                  class="codex-class"
+                >
+                  SHADOW KNIGHT
+                </span>
+
+
+                <div class="codex-stats">
+
+                  <div>
+                    <span
+                      class="stat-label"
+                      data-en="DAMAGE"
+                      data-es="DAÑO"
+                    >
+                      DAMAGE
+                    </span>
+
+                    <strong>
+                      28
+                    </strong>
+                  </div>
+
+
+                  <div>
+                    <span
+                      class="stat-label"
+                      data-en="HEALTH"
+                      data-es="VIDA"
+                    >
+                      HEALTH
+                    </span>
+
+                    <strong>
+                      85
+                    </strong>
+                  </div>
+
+                </div>
+
+
+                <p
+                  data-en="A swift warrior who relies on speed and precise attacks."
+                  data-es="Un guerrero veloz que depende de la velocidad y los ataques precisos."
+                >
+                  A swift warrior who relies on speed and precise attacks.
+                </p>
+
+              </div>
+
+            </article>
+
+
+
+            <!-- ================================
+                 HERO 3
+            ================================= -->
+
+            <article
+              class="codex-card"
+              data-category="heroes"
+              data-search="brutus berserker hero personaje guerrero"
+            >
+
+              <div class="codex-card-image hero-card">
+                🪓
+              </div>
+
+
+              <div class="codex-card-content">
+
+                <span class="codex-type">
+                  HERO
+                </span>
+
+
+                <h3>
+                  BRUTUS
+                </h3>
+
+
+                <span class="codex-class">
+                  BERSERKER
+                </span>
+
+
+                <div class="codex-stats">
+
+                  <div>
+                    <span
+                      class="stat-label"
+                      data-en="DAMAGE"
+                      data-es="DAÑO"
+                    >
+                      DAMAGE
+                    </span>
+
+                    <strong>
+                      38
+                    </strong>
+                  </div>
+
+
+                  <div>
+                    <span
+                      class="stat-label"
+                      data-en="HEALTH"
+                      data-es="VIDA"
+                    >
+                      HEALTH
+                    </span>
+
+                    <strong>
+                      140
+                    </strong>
+                  </div>
+
+                </div>
+
+
+                <p
+                  data-en="A powerful fighter who sacrifices agility for raw strength."
+                  data-es="Un luchador poderoso que sacrifica agilidad por fuerza bruta."
+                >
+                  A powerful fighter who sacrifices agility for raw strength.
+                </p>
+
+              </div>
+
+            </article>
+
+
+
+            <!-- ================================
+                 HERO 4
+            ================================= -->
+
+            <article
+              class="codex-card"
+              data-category="heroes"
+              data-search="lyra arcane ranger hero personaje arquera"
+            >
+
+              <div class="codex-card-image hero-card">
+                🏹
+              </div>
+
+
+              <div class="codex-card-content">
+
+                <span class="codex-type">
+                  HERO
+                </span>
+
+
+                <h3>
+                  LYRA
+                </h3>
+
+
+                <span class="codex-class">
+                  ARCANE RANGER
+                </span>
+
+
+                <div class="codex-stats">
+
+                  <div>
+                    <span
+                      class="stat-label"
+                      data-en="DAMAGE"
+                      data-es="DAÑO"
+                    >
+                      DAMAGE
+                    </span>
+
+                    <strong>
+                      48
+                    </strong>
+                  </div>
+
+
+                  <div>
+                    <span
+                      class="stat-label"
+                      data-en="HEALTH"
+                      data-es="VIDA"
+                    >
+                      HEALTH
+                    </span>
+
+                    <strong>
+                      90
+                    </strong>
+                  </div>
+
+                </div>
+
+
+                <p
+                  data-en="A ranged fighter who combines archery with mysterious magic."
+                  data-es="Una luchadora a distancia que combina arquería con magia misteriosa."
+                >
+                  A ranged fighter who combines archery with mysterious magic.
+                </p>
+
+              </div>
+
+            </article>
+
+
+
+            <!-- ================================
+                 HERO 5
+            ================================= -->
+
+            <article
+              class="codex-card"
+              data-category="heroes"
+              data-search="darius dragon knight hero personaje caballero dragon"
+            >
+
+              <div class="codex-card-image hero-card featured-card">
+                🐉
+              </div>
+
+
+              <div class="codex-card-content">
+
+                <span class="codex-type featured-type">
+                  HERO
+                </span>
+
+
+                <h3>
+                  DARIUS
+                </h3>
+
+
+                <span class="codex-class">
+                  DRAGON KNIGHT
+                </span>
+
+
+                <div class="codex-stats">
+
+                  <div>
+                    <span
+                      class="stat-label"
+                      data-en="DAMAGE"
+                      data-es="DAÑO"
+                    >
+                      DAMAGE
+                    </span>
+
+                    <strong>
+                      60
+                    </strong>
+                  </div>
+
+
+                  <div>
+                    <span
+                      class="stat-label"
+                      data-en="HEALTH"
+                      data-es="VIDA"
+                    >
+                      HEALTH
+                    </span>
+
+                    <strong>
+                      170
+                    </strong>
+                  </div>
+
+                </div>
+
+
+                <p
+                  data-en="A legendary warrior with immense strength and dragon-forged power."
+                  data-es="Un guerrero legendario con una fuerza inmensa y poder forjado por dragones."
+                >
+                  A legendary warrior with immense strength and dragon-forged power.
+                </p>
+
+              </div>
+
+            </article>
+
+
+
+            <!-- ================================
+                 MONSTER 1
+            ================================= -->
+
+            <article
+              class="codex-card"
+              data-category="creatures"
+              data-search="slime monster monstruo creature criatura"
+            >
+
+              <div class="codex-card-image creature-card">
+                🟢
+              </div>
+
+
+              <div class="codex-card-content">
+
+                <span class="codex-type creature-type">
+                  CREATURE
+                </span>
+
+
+                <h3>
+                  SLIME
+                </h3>
+
+
+                <span class="codex-class">
+                  BASIC CREATURE
+                </span>
+
+
+                <div class="codex-stats">
+
+                  <div>
+                    <span
+                      class="stat-label"
+                      data-en="DAMAGE"
+                      data-es="DAÑO"
+                    >
+                      DAMAGE
+                    </span>
+
+                    <strong>
+                      8
+                    </strong>
+                  </div>
+
+
+                  <div>
+                    <span
+                      class="stat-label"
+                      data-en="THREAT"
+                      data-es="PELIGRO"
+                    >
+                      THREAT
+                    </span>
+
+                    <strong>
+                      LOW
+                    </strong>
+                  </div>
+
+                </div>
+
+
+                <p
+                  data-en="A small creature that roams dangerous areas and attacks intruders."
+                  data-es="Una pequeña criatura que recorre zonas peligrosas y ataca a los intrusos."
+                >
+                  A small creature that roams dangerous areas and attacks intruders.
+                </p>
+
+              </div>
+
+            </article>
+
+
+
+            <!-- ================================
+                 MONSTER 2
+            ================================= -->
+
+            <article
+              class="codex-card"
+              data-category="creatures"
+              data-search="destirrius monster monstruo creature criatura"
+            >
+
+              <div class="codex-card-image creature-card destirrius-card">
+                👁️
+              </div>
+
+
+              <div class="codex-card-content">
+
+                <span class="codex-type creature-type">
+                  CREATURE
+                </span>
+
+
+                <h3>
+                  DESTIRRIUS
+                </h3>
+
+
+                <span class="codex-class">
+                  DARK CREATURE
+                </span>
+
+
+                <div class="codex-stats">
+
+                  <div>
+                    <span
+                      class="stat-label"
+                      data-en="DAMAGE"
+                      data-es="DAÑO"
+                    >
+                      DAMAGE
+                    </span>
+
+                    <strong>
+                      25
+                    </strong>
+                  </div>
+
+
+                  <div>
+                    <span
+                      class="stat-label"
+                      data-en="THREAT"
+                      data-es="PELIGRO"
+                    >
+                      THREAT
+                    </span>
+
+                    <strong>
+                      HIGH
+                    </strong>
+                  </div>
+
+                </div>
+
+
+                <p
+                  data-en="A dangerous creature born from the darkness within magic and capable of imitating forms."
+                  data-es="Una peligrosa criatura nacida de la oscuridad de la magia y capaz de imitar formas."
+                >
+                  A dangerous creature born from the darkness within magic and capable of imitating forms.
+                </p>
+
+              </div>
+
+            </article>
+
+
+
+            <!-- ================================
+                 MONSTER 3
+            ================================= -->
+
+            <article
+              class="codex-card"
+              data-category="creatures"
+              data-search="cave beast monster monstruo bestia"
+            >
+
+              <div class="codex-card-image creature-card">
+                🐺
+              </div>
+
+
+              <div class="codex-card-content">
+
+                <span class="codex-type creature-type">
+                  CREATURE
+                </span>
+
+
+                <h3>
+                  CAVE BEAST
+                </h3>
+
+
+                <span class="codex-class">
+                  WILD CREATURE
+                </span>
+
+
+                <div class="codex-stats">
+
+                  <div>
+                    <span
+                      class="stat-label"
+                      data-en="DAMAGE"
+                      data-es="DAÑO"
+                    >
+                      DAMAGE
+                    </span>
+
+                    <strong>
+                      18
+                    </strong>
+                  </div>
+
+
+                  <div>
+                    <span
+                      class="stat-label"
+                      data-en="THREAT"
+                      data-es="PELIGRO"
+                    >
+                      THREAT
+                    </span>
+
+                    <strong>
+                      MEDIUM
+                    </strong>
+                  </div>
+
+                </div>
+
+
+                <p
+                  data-en="A feral monster that lurks inside the deepest caves."
+                  data-es="Un monstruo salvaje que acecha en las cuevas más profundas."
+                >
+                  A feral monster that lurks inside the deepest caves.
+                </p>
+
+              </div>
+
+            </article>
+
+
+
+            <!-- ================================
+                 BOSS 1
+            ================================= -->
+
+            <article
+              class="codex-card"
+              data-category="bosses"
+              data-search="dungeon guardian boss jefe calabozo guardian"
+            >
+
+              <div class="codex-card-image boss-card">
+                👑
+              </div>
+
+
+              <div class="codex-card-content">
+
+                <span class="codex-type boss-type">
+                  BOSS
+                </span>
+
+
+                <h3>
+                  DUNGEON GUARDIAN
+                </h3>
+
+
+                <span class="codex-class">
+                  DUNGEON BOSS
+                </span>
+
+
+                <div class="codex-stats">
+
+                  <div>
+                    <span
+                      class="stat-label"
+                      data-en="DAMAGE"
+                      data-es="DAÑO"
+                    >
+                      DAMAGE
+                    </span>
+
+                    <strong>
+                      60
+                    </strong>
+                  </div>
+
+
+                  <div>
+                    <span
+                      class="stat-label"
+                      data-en="THREAT"
+                      data-es="PELIGRO"
+                    >
+                      THREAT
+                    </span>
+
+                    <strong>
+                      EXTREME
+                    </strong>
+                  </div>
+
+                </div>
+
+
+                <p
+                  data-en="A massive guardian protecting the secrets hidden inside the ancient dungeon."
+                  data-es="Un enorme guardián que protege los secretos ocultos dentro del antiguo calabozo."
+                >
+                  A massive guardian protecting the secrets hidden inside the ancient dungeon.
+                </p>
+
+              </div>
+
+            </article>
+
+
+
+            <!-- ================================
+                 BOSS 2
+            ================================= -->
+
+            <article
+              class="codex-card"
+              data-category="bosses"
+              data-search="shadow lord boss jefe lord sombra"
+            >
+
+              <div class="codex-card-image boss-card">
+                🦂
+              </div>
+
+
+              <div class="codex-card-content">
+
+                <span class="codex-type boss-type">
+                  BOSS
+                </span>
+
+
+                <h3>
+                  SHADOW LORD
+                </h3>
+
+
+                <span class="codex-class">
+                  DARK BOSS
+                </span>
+
+
+                <div class="codex-stats">
+
+                  <div>
+                    <span
+                      class="stat-label"
+                      data-en="DAMAGE"
+                      data-es="DAÑO"
+                    >
+                      DAMAGE
+                    </span>
+
+                    <strong>
+                      75
+                    </strong>
+                  </div>
+
+
+                  <div>
+                    <span
+                      class="stat-label"
+                      data-en="THREAT"
+                      data-es="PELIGRO"
+                    >
+                      THREAT
+                    </span>
+
+                    <strong>
+                      EXTREME
+                    </strong>
+                  </div>
+
+                </div>
+
+
+                <p
+                  data-en="A terrifying enemy surrounded by dark energy and ancient power."
+                  data-es="Un enemigo aterrador rodeado de energía oscura y poder ancestral."
+                >
+                  A terrifying enemy surrounded by dark energy and ancient power.
+                </p>
+
+              </div>
+
+            </article>
+
+
+
+            <!-- MENSAJE SIN RESULTADOS -->
+
+            <div
+              id="noResults"
+              class="no-results"
+              hidden
+            >
+
+              <div>
+                🔎
+              </div>
+
+              <h3 id="noResultsTitle">
+                NO RESULTS FOUND
+              </h3>
+
+              <p id="noResultsText">
+                Try another search or category.
+              </p>
+
+            </div>
+
+
+          </div>
+
+        </div>
+
+
+      </div>
+
+    </section>
+
+
+
+    <!-- ===================================================
+         LORE
+    ==================================================== -->
+
+    <section
+      id="lore"
+      class="screen lore-section"
+    >
+
+      <div class="lore-showcase">
+
+
+        <div class="lore-visual">
+
+          <div class="lore-orb"></div>
+
+
+          <div class="lore-symbol">
+            ✦
+          </div>
+
+
+          <span
+            class="lore-label"
+            id="loreVisualLabel"
+          >
+            THE LEGEND
+          </span>
+
+
+          <h2 id="loreVisualTitle">
+            VANGUARD<br>
+            OF THE<br>
+            LIGHT
+          </h2>
+
+
+          <p id="loreVisualText">
+            A world shaped by magic, conflict and the search for balance.
+          </p>
+
+        </div>
+
+
+        <div class="lore-info">
+
+
+          <span
+            class="section-tag"
+            id="loreTag"
+          >
+            THE LORE
+          </span>
+
+
+          <h2 id="loreTitle">
+            THE LEGEND OF THE PRISM
+          </h2>
+
+
+          <div class="gold-line"></div>
+
+
+          <h3 id="loreName">
+            THE ORIGIN OF ABSOLTUS
+          </h3>
+
+
+          <div class="lore-summary">
+
+
+            <p id="loreParagraph1">
+              Thousands of years ago, humans lived alongside elves,
+              orcs and alchemists while facing the threat of the
+              Destirrius, creatures born from the darkness within magic.
+            </p>
+
+
+            <p id="loreParagraph2">
+              The different races learned to work together, and the
+              alchemists discovered that magic was an extraordinary
+              power that could also demand a terrible price when
+              pushed beyond its limits.
+            </p>
+
+
+            <p id="loreParagraph3">
+              In time, the human kingdom of Absoltus rose under the
+              rule of Hirocles Artemisa III. His son Dionisio grew
+              into a skilled and compassionate warrior, but his
+              relationship with a Destirrius named Emelta would
+              change everything.
+            </p>
+
+
+            <p id="loreParagraph4">
+              Their forbidden bond led to persecution and tragedy.
+              After their deaths, the different territories gathered
+              to decide the future of the world and create a way to
+              contain magic, preserve balance and weaken the Destirrius.
+            </p>
+
+
+          </div>
+
+
+          <div class="lore-quote">
+
+            <span class="quote-symbol">
+              ✦
+            </span>
+
+            <p id="loreQuote">
+              Magic is a valuable resource. But in the wrong hands,
+              used for selfishness or pushed beyond its limits,
+              it always demands a price.
+            </p>
+
+          </div>
+
+
+          <div class="lore-download">
+
+            <a
+              href=""
+              id="loreDownloadButton"
+              class="lore-download-button"
+              aria-disabled="true"
+            >
+              DOWNLOAD STORY
+            </a>
+
+
+            <span id="loreDownloadNote">
+              Full story document not included in this public demo
+            </span>
+
+          </div>
+
+
+        </div>
+
+      </div>
+
+    </section>
+
+
+
+    <!-- ===================================================
+         SOCIAL
+    ==================================================== -->
+
+    <section
+      id="social"
+      class="screen social-section"
+    >
+
+      <div class="social-showcase">
+
+
+        <div class="social-visual">
+
+          <div class="social-orb"></div>
+
+
+          <div class="social-icon">
+            💬
+          </div>
+
+
+          <span
+            id="socialVisualLabel"
+            class="social-label"
+          >
+            COMMUNITY
+          </span>
+
+
+          <h2 id="socialVisualTitle">
+            JOIN THE<br>
+            ADVENTURE
+          </h2>
+
+
+          <p id="socialVisualText">
+            Meet other players, share your discoveries
+            and talk about Small Adventure.
+          </p>
+
+        </div>
+
+
+        <div class="social-info">
+
+
+          <span
+            id="socialTag"
+            class="section-tag"
+          >
+            COMMUNITY
+          </span>
+
+
+          <h2 id="socialTitle">
+            JOIN OUR FORUM
+          </h2>
+
+
+          <div class="gold-line"></div>
+
+
+          <h3 id="socialName">
+            SMALL ADVENTURE COMMUNITY
+          </h3>
+
+
+          <p id="socialDescription">
+            Enter the official Small Adventure forum to meet
+            other players, discuss the game, share ideas and
+            become part of the community.
+          </p>
+
+
+          <div class="social-features">
+
+
+            <div class="social-feature">
+
+              <div class="social-feature-icon">
+                💬
+              </div>
+
+              <strong id="socialFeature1Title">
+                DISCUSS
+              </strong>
+
+              <p id="socialFeature1Text">
+                Talk about the game and its adventures.
+              </p>
+
+            </div>
+
+
+            <div class="social-feature">
+
+              <div class="social-feature-icon">
+                ⭐
+              </div>
+
+              <strong id="socialFeature2Title">
+                SHARE
+              </strong>
+
+              <p id="socialFeature2Text">
+                Share discoveries, ideas and experiences.
+              </p>
+
+            </div>
+
+
+            <div class="social-feature">
+
+              <div class="social-feature-icon">
+                👥
+              </div>
+
+              <strong id="socialFeature3Title">
+                COMMUNITY
+              </strong>
+
+              <p id="socialFeature3Text">
+                Meet other Small Adventure players.
+              </p>
+
+            </div>
+
+
+          </div>
+
+
+          <div class="forum-area">
+
+            <a
+              href=""
+              id="forumLink"
+              class="forum-button"
+              target="_blank"
+              rel="noopener noreferrer"
+            >
+              VISIT FORUM
+            </a>
+
+
+            <span id="forumNote">
+              Forum coming soon
+            </span>
+
+          </div>
+
+
+        </div>
+
+      </div>
+
+    </section>
+
+
+
+    <!-- ===================================================
+         STORE
+    ==================================================== -->
+
+    <section
+      id="store"
+      class="screen store-section"
+    >
+
+      <div class="store-container">
+
+
+        <div class="store-header">
+
+          <div>
+
+            <span
+              id="storeTag"
+              class="section-tag"
+            >
+              THE SHOP
+            </span>
+
+
+            <h2 id="storeTitle">
+              CHARACTER STORE
+            </h2>
+
+
+            <p id="storeDescription">
+              Choose your hero and prepare for your next adventure.
+            </p>
+
+          </div>
+
+
+          <div class="store-promo">
+
+            <span>
+              %
+            </span>
+
+            <div>
+
+              <strong id="promoTitle">
+                SPECIAL PROMOTIONS
+              </strong>
+
+              <small id="promoText">
+                Limited offers available
+              </small>
+
+            </div>
+
+          </div>
+
+        </div>
+
+
+
+        <div class="characters-grid">
+
+
+          <!-- ARIN -->
+
+          <article class="character-card">
+
+            <span class="character-badge">
+              STARTER
+            </span>
+
+            <div class="character-avatar knight-avatar">
+              🛡️
+            </div>
+
+            <h3>
+              ARIN
+            </h3>
+
+            <span
+              class="character-class"
+              id="char1Class"
+            >
+              KNIGHT
+            </span>
+
+            <div class="damage-box">
+
+              <div class="stat-row">
+
+                <span id="char1DamageLabel">
+                  DAMAGE
+                </span>
+
+                <strong>
+                  20
+                </strong>
+
+              </div>
+
+              <div class="damage-bar">
+
+                <div class="damage-fill damage-20"></div>
+
+              </div>
+
+            </div>
+
+
+            <div class="character-price">
+              <span>100</span> 🪙
+            </div>
+
+
+            <button
+              class="character-button"
+              type="button"
+            >
+              SELECT
+            </button>
+
+          </article>
+
+
+
+          <!-- KAEL -->
+
+          <article class="character-card">
+
+            <span class="character-badge promo-badge">
+              15% OFF
+            </span>
+
+            <div class="character-avatar shadow-avatar">
+              🗡️
+            </div>
+
+            <h3>
+              KAEL
+            </h3>
+
+            <span
+              class="character-class"
+              id="char2Class"
+            >
+              SHADOW KNIGHT
+            </span>
+
+            <div class="damage-box">
+
+              <div class="stat-row">
+
+                <span id="char2DamageLabel">
+                  DAMAGE
+                </span>
+
+                <strong>
+                  28
+                </strong>
+
+              </div>
+
+              <div class="damage-bar">
+
+                <div class="damage-fill damage-28"></div>
+
+              </div>
+
+            </div>
+
+
+            <div class="character-price">
+
+              <span>
+                212
+              </span>
+
+              🪙
+
+              <del>
+                250
+              </del>
+
+            </div>
+
+
+            <button
+              class="character-button"
+              type="button"
+            >
+              SELECT
+            </button>
+
+          </article>
+
+
+
+          <!-- BRUTUS -->
+
+          <article class="character-card">
+
+            <span class="character-badge">
+              ELITE
+            </span>
+
+            <div class="character-avatar berserker-avatar">
+              🪓
+            </div>
+
+            <h3>
+              BRUTUS
+            </h3>
+
+            <span
+              class="character-class"
+              id="char3Class"
+            >
+              BERSERKER
+            </span>
+
+            <div class="damage-box">
+
+              <div class="stat-row">
+
+                <span id="char3DamageLabel">
+                  DAMAGE
+                </span>
+
+                <strong>
+                  38
+                </strong>
+
+              </div>
+
+              <div class="damage-bar">
+
+                <div class="damage-fill damage-38"></div>
+
+              </div>
+
+            </div>
+
+
+            <div class="character-price">
+              <span>400</span> 🪙
+            </div>
+
+
+            <button
+              class="character-button"
+              type="button"
+            >
+              SELECT
+            </button>
+
+          </article>
+
+
+
+          <!-- LYRA -->
+
+          <article class="character-card">
+
+            <span class="character-badge new-badge">
+              NEW
+            </span>
+
+            <div class="character-avatar ranger-avatar">
+              🏹
+            </div>
+
+            <h3>
+              LYRA
+            </h3>
+
+            <span
+              class="character-class"
+              id="char4Class"
+            >
+              ARCANE RANGER
+            </span>
+
+            <div class="damage-box">
+
+              <div class="stat-row">
+
+                <span id="char4DamageLabel">
+                  DAMAGE
+                </span>
+
+                <strong>
+                  48
+                </strong>
+
+              </div>
+
+              <div class="damage-bar">
+
+                <div class="damage-fill damage-48"></div>
+
+              </div>
+
+            </div>
+
+
+            <div class="character-price">
+              <span>650</span> 🪙
+            </div>
+
+
+            <button
+              class="character-button"
+              type="button"
+            >
+              SELECT
+            </button>
+
+          </article>
+
+
+
+          <!-- DARIUS -->
+
+          <article
+            class="character-card featured-character"
+          >
+
+            <span class="character-badge promo-badge">
+              20% OFF
+            </span>
+
+            <div class="character-avatar dragon-avatar">
+              🐉
+            </div>
+
+            <h3>
+              DARIUS
+            </h3>
+
+            <span
+              class="character-class"
+              id="char5Class"
+            >
+              DRAGON KNIGHT
+            </span>
+
+            <div class="damage-box">
+
+              <div class="stat-row">
+
+                <span id="char5DamageLabel">
+                  DAMAGE
+                </span>
+
+                <strong>
+                  60
+                </strong>
+
+              </div>
+
+              <div class="damage-bar">
+
+                <div class="damage-fill damage-60"></div>
+
+              </div>
+
+            </div>
+
+
+            <div class="character-price">
+
+              <span>
+                720
+              </span>
+
+              🪙
+
+              <del>
+                900
+              </del>
+
+            </div>
+
+
+            <button
+              class="character-button"
+              type="button"
+            >
+              SELECT
+            </button>
+
+          </article>
+
+
+        </div>
+
+
+        <p
+          id="storeNote"
+          class="store-note"
+        >
+          Character purchases will be available when the store launches.
+        </p>
+
+
+      </div>
+
+    </section>
+
+
+  </main>
+
+
+
+  <!-- =====================================================
+       FOOTER
+  ====================================================== -->
+
+  <footer class="footer">
+
+    <p id="footerText">
+      © Small Adventure
+    </p>
+
+  </footer>
+
+
+
+  <script src="script.js"></script>
+
+</body>
+
+</html>
