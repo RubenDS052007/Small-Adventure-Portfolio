@@ -1603,7 +1603,7 @@ languageButton.addEventListener("click", () => {
 
 
     loreDownloadNote.textContent =
-      "Documento completo no incluido en esta demo pública";
+      "Historia completa próximamente";
 
 
     // STORE
@@ -1994,7 +1994,7 @@ languageButton.addEventListener("click", () => {
 
 
     loreDownloadNote.textContent =
-      "Full story document not included in this public demo";
+      "Full story coming soon";
 
 
     // STORE
@@ -2097,5 +2097,5 @@ languageButton.addEventListener("click", () => {
 
 });
 
-// Public portfolio: keep the private story document out of the demo.
+// Story download is pending availability.
 loreDownloadButton.addEventListener('click', (event) => event.preventDefault());
